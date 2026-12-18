@@ -4,8 +4,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f0c29,50:6a11cb,100:2575fc&text=ASMAA%20FARES&fontColor=ffffff&fontSize=60&fontAlignY=45&desc=my%20profile%2C%20but%20make%20it%20a%20testbench&descAlignY=68&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=2575FF&center=true&vCenter=true&width=720&lines=assert+(asmaa.coffee+%7C-%3E+asmaa.ships_code);Training+a+model+to+hear+how+you+feel+%F0%9F%8E%A7;Birzeit+University+%C2%B7+Ramallah+%F0%9F%87%B5%F0%9F%87%B8" />
-
 </div>
 
 ---
