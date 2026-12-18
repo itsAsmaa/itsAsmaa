@@ -1,4 +1,4 @@
-<!-- Put this in a repo named exactly "itsAsmaa" (same as your username), public, with this file as README.md -->
+[<!-- Put this in a repo named exactly "itsAsmaa" (same as your username), public, with this file as README.md -->
 
 <div align="center">
 
@@ -99,3 +99,4 @@ I'm a Computer Systems Engineering graduate from **Birzeit University** (July 20
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2575fc,50:6a11cb,100:0f0c29&section=footer" width="100%" />
 
 </div>
+](https://www.linkedin.com/in/asmaafares/)
