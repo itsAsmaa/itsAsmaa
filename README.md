@@ -89,11 +89,6 @@ Pipelines, hazards, predication, UVM-style verification, and why the bug is alwa
 I'm an authorized Linux instructor at Birzeit and a volunteer Verilog tutor. Ask me anything.
 </details>
 
-<details>
-<summary><b>⚛️ I want to talk quantum</b></summary>
-
-I co-organize Qiskit Fall Fest 2026 through the campus Quantum Computing Club.
-</details>
 
 ---
 
