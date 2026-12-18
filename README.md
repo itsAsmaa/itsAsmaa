@@ -16,7 +16,6 @@
 class Asmaa;
   string name      = "Asmaa Fares";
   string degree    = "B.Sc. Computer Systems Engineering, Birzeit (2026)";
-  string home      = "Ramallah, Palestine";
   string languages[] = '{"English", "Arabic"};
   string side_a    = "AI/ML: speech + vision + LLM evaluation";
   string side_b    = "Hardware: SystemVerilog design & verification";
