@@ -26,8 +26,7 @@ I'm a Computer Systems Engineering graduate from **Birzeit University** (July 20
 - 📄 I co-authored a **speech emotion recognition** paper that I'm now pushing toward a Q1/Q2 journal
 - 🐧 I'm an **authorized Linux instructor** at Birzeit and a volunteer Verilog tutor
 - 🔬 I'm deep into **Arabic-language LLM evaluation** (critical-thinking benchmarks)
-- ⚛️ I co-organize Qiskit Fall Fest 2026 with the campus Quantum Computing Club
-- 🌍 Born in the USA, based in Ramallah, and I speak English and Arabic
+
 
 ---
 
