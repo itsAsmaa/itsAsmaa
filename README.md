@@ -133,7 +133,6 @@ I'm an authorized Linux instructor at Birzeit and a volunteer Verilog tutor. Ask
 
 <a href="https://itsasmaa.github.io/Asmaa-Fares-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-6a11cb?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/asmaafares/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:faresasmaa205@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:2575fc,50:6a11cb,100:0f0c29&section=footer" width="100%" />
 
