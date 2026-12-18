@@ -93,7 +93,6 @@ I'm a Computer Systems Engineering graduate from **Birzeit University** (July 20
 
 <a href="https://itsasmaa.github.io/Asmaa-Fares-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-6a11cb?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/asmaafares/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:faresasmaa205@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
 
