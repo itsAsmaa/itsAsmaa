@@ -42,13 +42,41 @@ endgroup
 ## 🧬 Pipeline I'm obsessed with
 
 ```mermaid
-flowchart LR
-    A[🎤 Voice] --> C[Feature<br/>extraction]
-    B[🙂 Face] --> C
-    C --> D{Multimodal<br/>fusion}
-    D --> E[😊 Emotion<br/>in real time]
+flowchart TB
+    subgraph AUD["🎤 Audio branch (speech emotion)"]
+        direction TB
+        A1["Live mic / audio file"] --> A2["Noise gate"]
+        A2 --> A3["Pre-emphasis 0.97"]
+        A3 --> A4["Voice activity detection"]
+        A4 --> A5["3 s window · 44.1 kHz"]
+        A5 --> A6["Feature extraction<br/>40 MFCC mean+std · chroma · mel<br/>ZCR · RMS = 162 features"]
+        A6 --> A7["SelectKBest 162 → 80"]
+        A7 --> A8["StandardScaler"]
+        A8 --> A9["Voting ensemble<br/>SVM + Random Forest"]
+        A9 --> A10["Calibration layer<br/>class-weight fix for disgust"]
+    end
+
+    subgraph FAC["🙂 Face branch (visual emotion)"]
+        direction TB
+        F1["Webcam frames"] -.-> F2["Face detection"]
+        F2 -.-> F3["Crop + align + normalize"]
+        F3 -.-> F4["Face emotion model"]
+    end
+
+    A10 --> D{"Multimodal<br/>fusion"}
+    F4 -.-> D
+    D --> E["😊 Top-2 emotion pair<br/>28 combinations"]
+    E --> G["Gradio app<br/>live mic · file upload · report"]
+    G --> H["Session report<br/>CSV · Excel · PDF + charts"]
+
+    classDef audio fill:#1a1a2e,color:#fff,stroke:#6a11cb
+    classDef face fill:#1a1a2e,color:#fff,stroke:#2575fc,stroke-dasharray: 4 3
+    class A1,A2,A3,A4,A5,A6,A7,A8,A9,A10 audio
+    class F1,F2,F3,F4 face
     style D fill:#6a11cb,color:#fff,stroke:#2575fc
     style E fill:#2575fc,color:#fff
+    style G fill:#1a1a2e,color:#fff,stroke:#2575fc
+    style H fill:#1a1a2e,color:#fff,stroke:#2575fc
 ```
 
 That's my graduation project: a real-time voice + face emotion analyzer. The speech side became a paper I'm now pushing toward a Q1/Q2 journal.
